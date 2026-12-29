@@ -1,5 +1,6 @@
 ---
-descripcion: "IA y automatización para empresas de Murcia: almacenes agrícolas, conserveras, transporte, clínicas y comercio. Llamada gratuita de 30 minutos y visita."
+descripcion: "Consultoría y agencia de IA en Murcia: soluciones de inteligencia artificial, agentes y automatización de procesos para empresas. Llamada gratis y visita."
+actualizado: "2026-12-29"
 ---
 
 ## Las empresas de Murcia y su día a día
@@ -26,9 +27,9 @@ Horarios, cómo prepararse para una prueba, qué documentación traer. Un asiste
 
 Un mayorista recibe pedidos por mensaje, por correo o a través del comercial. La IA puede convertir esos mensajes en pedidos dentro de tu programa, avisar si falta género y ordenar el reparto por rutas. Una persona confirma cada pedido antes de que salga del almacén.
 
-### Presupuestos y seguimiento en empresas de servicios
+### Presupuestos, administración y despachos profesionales
 
-Para una instaladora, una ingeniería o una empresa de mantenimiento, un CRM a medida (la herramienta donde queda cada cliente con su historial) recoge los contactos que llegan por la web, prepara el borrador del presupuesto con tus tarifas y recuerda a quién hay que llamar esta semana. El técnico ajusta y envía; nada sale sin su revisión.
+Para una instaladora, una ingeniería o una empresa de mantenimiento, un CRM a medida (la herramienta donde queda cada cliente con su historial) recoge los contactos que llegan por la web, prepara el borrador del presupuesto con tus tarifas y recuerda a quién hay que llamar esta semana. El técnico ajusta y envía; nada sale sin su revisión. Para el conjunto de la administración de una pyme, hemos reunido los flujos principales en [consultoría y agencia de IA para automatizar pymes en Murcia](/soluciones/agencia-ia-automatizacion-procesos-pymes-murcia), y para las asesorías y gestorías murcianas, en [IA para asesorías en Murcia y Valencia: contabilidad y diario](/soluciones/ia-libro-diario-asesorias-murcia-valencia).
 
 ## Cómo trabajamos en Murcia
 

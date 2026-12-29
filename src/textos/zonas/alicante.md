@@ -1,5 +1,6 @@
 ---
-descripcion: "IA y automatización para empresas de Alicante, nuestra base: hostelería, comercio, puerto, despachos y clínicas. Llamada gratuita de 30 minutos y visita."
+descripcion: "Consultoría y agencia de inteligencia artificial en Alicante: soluciones de IA para empresas, automatización de procesos y agentes. Llamada gratis y visita."
+actualizado: "2026-12-29"
 ---
 
 ## Alicante, la ciudad desde la que trabajamos
@@ -16,7 +17,7 @@ Entre semana llama la clientela de siempre; en verano y los días de crucero esc
 
 ### Papeles en asesorías, gestorías y despachos
 
-Un despacho recibe facturas, escrituras y requerimientos por correo, en papel y en fotos. La lectura de documentos con IA los clasifica, saca los datos y los lleva al programa que ya usa el despacho, y un asistente interno responde sobre convenios o contratos citando el apartado. El criterio sigue siendo del profesional: automatizamos el trabajo, no asesoramos. El detalle para despachos está en [IA para asesorías y gestorías de Alicante](/soluciones/ia-asesorias-gestorias-alicante).
+Un despacho recibe facturas, escrituras y requerimientos por correo, en papel y en fotos. La lectura de documentos con IA los clasifica, saca los datos y los lleva al programa que ya usa el despacho, y un asistente interno responde sobre convenios o contratos citando el apartado. El criterio sigue siendo del profesional: automatizamos el trabajo, no asesoramos. El detalle para despachos está en [IA para asesorías y gestorías de Alicante](/soluciones/ia-asesorias-gestorias-alicante) y, para despachos veteranos que prefieren avanzar paso a paso, en [IA sin traumas para asesorías tradicionales de Alicante y Albacete](/soluciones/digitalizacion-suave-asesorias-tradicionales-alicante-albacete).
 
 ### Citas y llamadas en clínicas y consultas
 

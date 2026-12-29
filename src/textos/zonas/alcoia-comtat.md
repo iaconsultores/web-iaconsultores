@@ -1,5 +1,6 @@
 ---
-descripcion: "IA y automatización para empresas de l'Alcoià y el Comtat: textil y papel en Alcoi, juguete y plástico en Ibi, Onil y Castalla. Diagnóstico gratuito."
+descripcion: "Consultor de IA y automatización en l'Alcoià y el Comtat: agentes y soluciones de IA en Alcoy (Alcoi), Ibi, Cocentaina, Onil y Castalla. Llamada gratuita."
+actualizado: "2026-12-29"
 ---
 
 ## L'Alcoià y el Comtat, tierra de fábricas entre montañas
@@ -18,7 +19,7 @@ Para estos procesos proponemos piezas concretas. Un asistente de IA que conoce t
 
 ### Textil en Alcoi
 
-Colecciones, muestras, pedidos de clientes industriales y fichas de composición y ensayos que hay que tener a mano para cada cliente. Lo desarrollamos en [IA para el textil de Alcoi](/soluciones/ia-textil-alcoi), y en la página de [Alcoi](/consultoria-ia/alcoi) tienes ideas para el resto de su industria.
+Colecciones, muestras, pedidos de clientes industriales y fichas de composición y ensayos que hay que tener a mano para cada cliente. Lo desarrollamos en [IA para el textil de Alcoi](/soluciones/ia-textil-alcoi), en [agentes de IA y automatización de flujos para empresas de Alcoy](/soluciones/agentes-ia-automatizacion-flujos-empresas-alcoy) y en la página de [Alcoi](/consultoria-ia/alcoi).
 
 ### Juguete y plástico en la Foia de Castalla
 

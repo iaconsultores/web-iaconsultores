@@ -1,5 +1,6 @@
 ---
-descripcion: "Consultoría de IA y automatización para empresas de Alcoi (Alcoy): textil, papel, metal y alimentación. Llamada gratuita de 30 minutos y visita a tu fábrica."
+descripcion: "Consultor y agencia de IA en Alcoy (Alcoi): soluciones de IA a medida, agentes y automatización de flujos de trabajo para empresas. Llamada gratis y visita."
+actualizado: "2026-12-29"
 ---
 
 ## Alcoi, oficio industrial entre montañas
@@ -30,13 +31,13 @@ En textil, envases o alimentación, cada envío lleva su certificado de lote, su
 
 Una empresa de alimentación tiene que mantener al día ingredientes, alérgenos y fichas de producto para cada distribuidor. La IA puede detectar incoherencias entre la receta, la etiqueta y la ficha que se envía, y avisar antes de que salga un error. La decisión final es de quien firma la etiqueta.
 
-## IA para empresas de Alcoy: asistentes, agentes y automatización
+## Consultor y soluciones de IA a medida en Alcoy: agentes y flujos de trabajo
 
-En una empresa de Alcoy, la IA tiene sentido cuando resuelve algo que ya pasa cada semana. Un asistente de IA puede contestar a los técnicos sobre procedimientos y fichas de máquina; un agente puede leer las peticiones de oferta que entran en el taller, clasificarlas y dejar la hoja de cálculo a medio preparar; un chatbot en la web puede atender a los clientes de un comercio cuando la tienda está cerrada. Todo eso lo explicamos en [agentes de IA y chatbots](/servicios/agentes-ia-y-chatbots), siempre con una persona que revisa lo que sale hacia fuera.
+Quien busca un consultor de IA o una agencia de automatización en Alcoy rara vez quiere experimentos teóricos: necesita que un proceso repetitivo de fábrica o de administración deje de atascar la semana. Un asistente de IA privado puede contestar a los técnicos sobre procedimientos y fichas de máquina; un agente de IA puede leer las peticiones de oferta que entran en el taller, clasificarlas y dejar la hoja de cálculo preparada; un chatbot en la web puede atender consultas de un comercio cuando la tienda está cerrada. Todo eso lo explicamos en [agentes de IA y chatbots](/servicios/agentes-ia-y-chatbots) y con ejemplos concretos de la ciudad en [agentes de IA y automatización de flujos para empresas de Alcoy](/soluciones/agentes-ia-automatizacion-flujos-empresas-alcoy), siempre con una persona que valida lo que sale hacia fuera.
 
-La otra mitad del trabajo es automatizar los flujos de trabajo: que los certificados de cada lote se reúnan solos, que el pedido del cliente pase al programa de gestión sin teclearlo otra vez o que la ficha de alérgenos cambie a la vez que la receta. Es lo que hacemos en [automatización de procesos](/servicios/automatizacion-de-procesos), conectando las aplicaciones que ya usáis.
+La otra mitad del trabajo es la automatización de flujos de trabajo en Alcoy: que los certificados de cada lote se reúnan solos, que el pedido del cliente pase al programa de gestión sin teclearlo dos veces o que la ficha de alérgenos se revise cuando cambia la receta. Es lo que hacemos en [automatización de procesos](/servicios/automatizacion-de-procesos), conectando las aplicaciones que ya usáis.
 
-Y cuando ningún programa se adapta a la forma de trabajar de una tejeduría, un taller de mecanizado o una empresa de alimentación alcoyana, diseñamos una [solución de IA a medida](/servicios/soluciones-ia-a-medida). Si lo primero que necesitas es que tu equipo aprenda a usar la IA con criterio, empezamos por la formación.
+Y cuando ningún programa estándar encaja con una tejeduría, un taller de mecanizado o una fábrica alimentaria alcoyana, desarrollamos [soluciones de IA a medida](/servicios/soluciones-ia-a-medida). Si prefieres que tu plantilla domine estas herramientas primero, arrancamos por [formación y estrategia de IA](/servicios/formacion-y-estrategia-ia).
 
 ## Cómo trabajamos en Alcoi
 
