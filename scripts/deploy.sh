@@ -53,6 +53,8 @@ if [[ -f "${HBUILDS}/current/.metadata.json" ]]; then
 fi
 
 export PATH="${NODE_BIN}:$PATH"
+export RAYON_NUM_THREADS=2 TOKIO_WORKER_THREADS=2 UV_THREADPOOL_SIZE=2
+trap '\''rm -rf "${REL_DIR}"'\'' ERR
 cd "${REL_DIR}/nodejs"
 npm install --no-audit --no-fund
 "$NODE_BIN/node" -e '\''
@@ -61,6 +63,7 @@ npm install --no-audit --no-fund
   if (fs.existsSync(process.argv[1])) process.loadEnvFile(process.argv[1]);
   execSync("npm run build", { stdio: "inherit" });
 '\'' "${HBUILDS}/config/.env"
+trap - ERR
 mkdir -p tmp
 touch tmp/restart.txt
 
