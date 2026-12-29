@@ -15,7 +15,8 @@
     "local": "astro build && node scripts/local.mjs",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "tipos": "astro sync && tsc --noEmit"
+    "tipos": "astro sync && tsc --noEmit",
+    "deploy": "bash scripts/deploy.sh"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.131.0",
