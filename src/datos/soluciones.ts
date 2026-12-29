@@ -2,6 +2,14 @@
  *  Aquí está la estructura (sector y zonas a las que se enlaza); el texto está en src/textos/soluciones/<slug>.md.
  *  Son ejemplos de lo que se puede hacer, nunca casos de clientes. */
 
+export interface NotaRelacionada {
+  titulo: string;
+  antes: string;
+  enlace: string;
+  textoEnlace: string;
+  despues: string;
+}
+
 export interface Solucion {
   slug: string;
   /** Sector con el que se agrupa en /soluciones */
@@ -10,11 +18,17 @@ export interface Solucion {
   zonas: string[];
   /** Nota al final del artículo con un enlace a otra web de la misma sociedad (Agentia Codex S.L.), cuando viene a cuento.
    *  Va aquí y no en el Markdown porque los textos no llevan enlaces externos. */
-  relacionado?: { titulo: string; antes: string; enlace: string; textoEnlace: string; despues: string };
+  relacionado?: NotaRelacionada;
+  relacionados?: NotaRelacionada[];
 }
 
-/** Relevo Asesor (relevoasesor.es) es otra web de Agentia Codex S.L.: compraventa y traspaso de asesorías y gestorías. */
+/** Otras webs especializadas de Agentia Codex S.L. */
 export const RELEVO_ASESOR_ALICANTE = "https://relevoasesor.es/vender-asesoria/alicante/";
+export const RELEVO_ASESOR_HOME = "https://relevoasesor.es/";
+export const CONTALIGENCIA_HOME = "https://contaligencia.com/";
+export const CONTALIGENCIA_ASESORIAS = "https://contaligencia.com/asesorias";
+export const CONTALIGENCIA_INTEGRACIONES = "https://contaligencia.com/integraciones";
+export const AGENTIA_CONTABLE_EXT = "https://agentiacontable.com/externalizar-contabilidad";
 
 export const SECTORES = [
   "Industria y fabricación",
@@ -65,6 +79,53 @@ export const SOLUCIONES: readonly (Solucion & { sector: Sector })[] = [
       textoEnlace: "traspaso y la venta de asesorías en Alicante",
       despues: ": el mercado de la provincia comarca a comarca, quién compra y cómo se valora un despacho.",
     },
+    relacionados: [
+      {
+        titulo: "¿Buscas que el Libro Diario se haga solo aprendiendo las subcuentas de cada cliente?",
+        antes: "Contaligencia, plataforma desarrollada por Agentia Codex S.L., ofrece ",
+        enlace: CONTALIGENCIA_ASESORIAS,
+        textoEnlace: "Libro Diario y contabilidad automática con IA para asesorías",
+        despues: " en servidores europeos, exportando sin cambiar de programa a A3, ContaSOL, Sage, Cegid, Holded o Anfix.",
+      },
+    ],
+  },
+  {
+    slug: "ia-despachos-contables-elche-orihuela", sector: "Comercio, servicios y logística", zonas: ["orihuela", "elche", "vega-baja", "provincia-de-alicante"],
+    relacionados: [
+      {
+        titulo: "Plataforma propia de Libro Diario automático multi-ERP",
+        antes: "Dentro de Agentia Codex S.L. desarrollamos ",
+        enlace: CONTALIGENCIA_HOME,
+        textoEnlace: "Contaligencia: Libro Diario y contabilidad automática con IA",
+        despues: ", que aprende las subcuentas históricas de cada empresa cliente y exporta asientos cuadrados a A3, ContaSOL, Sage, Cegid, Holded, Anfix, Odoo y Business Central.",
+      },
+      {
+        titulo: "¿Valoras comprar una cartera o vender tu asesoría por jubilación?",
+        antes: "En ",
+        enlace: RELEVO_ASESOR_HOME,
+        textoEnlace: "Relevo Asesor (compraventa y traspaso de asesorías en España)",
+        despues: ", también de Agentia Codex S.L., conectamos de forma confidencial a titulares que quieren vender su despacho con compradores cualificados.",
+      },
+    ],
+  },
+  {
+    slug: "automatizacion-documental-administrativa-pymes-valencia-murcia", sector: "Comercio, servicios y logística", zonas: ["murcia", "region-de-murcia", "provincia-de-valencia", "provincia-de-alicante"],
+    relacionados: [
+      {
+        titulo: "Contabilidad automática conectada a tu ERP actual",
+        antes: "Si tu departamento financiero trabaja con Odoo, Business Central, Holded, Sage, ContaSOL, Cegid o A3, ",
+        enlace: CONTALIGENCIA_INTEGRACIONES,
+        textoEnlace: "Contaligencia automatiza el Libro Diario y las integraciones contables",
+        despues: " aprendiendo el plan de subcuentas propio de la sociedad y conciliando bancos en la Unión Europea.",
+      },
+      {
+        titulo: "¿Prefieres delegar la producción contable en un equipo especializado?",
+        antes: "Otra línea de Agentia Codex S.L., ",
+        enlace: AGENTIA_CONTABLE_EXT,
+        textoEnlace: "Agentia Contable (servicio de externalización contable para empresas y despachos)",
+        despues: ", ejecuta la contabilidad diaria con equipo humano en España entregando los libros listos en el programa del cliente o de su asesoría.",
+      },
+    ],
   },
   { slug: "automatizacion-comercios-san-vicente", sector: "Comercio, servicios y logística", zonas: ["san-vicente-del-raspeig", "alicante", "alacanti"] },
   { slug: "ia-clinicas-sant-joan-alicante", sector: "Comercio, servicios y logística", zonas: ["sant-joan-d-alacant", "alicante", "murcia"] },

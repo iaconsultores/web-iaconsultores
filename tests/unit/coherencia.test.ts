@@ -11,19 +11,19 @@ describe("la web y el asistente dicen lo mismo", () => {
     const html = leer("src/components/servicios/servicios.html");
     for (const s of SERVICIOS) expect(html).toContain(s.titulo);
   });
-  it("la web pública y el asistente no nombran el producto anterior ni el servicio de contabilidad como propios", () => {
-    const publico = [
+  it("la web pública y el asistente no nombran el producto anterior ni el servicio de contabilidad como propios (salvo el pie de webs de la misma sociedad)", () => {
+    const publicoSinPie = [
       ...["portada", "panel", "servicios", "flujos", "contenido"].flatMap((s) => [`${s}.html`, `${s}.js`].map((f) => `src/components/${s}/${f}`)),
       "src/components/portada/portada-2.js",
       "src/components/Nav.astro",
-      "src/components/Pie.astro",
       "src/pages/index.astro",
       "src/datos/sitio.ts",
       "src/datos/servicios.ts",
     ].map(leer).join("\n") + CONOCIMIENTO;
     for (const prohibido of [/Agentia Contable/i, /agentiacontable\.com/i, /contable\.cloud/i, /facturación y contabilidad con IA/i]) {
-      expect(publico).not.toMatch(prohibido);
+      expect(publicoSinPie).not.toMatch(prohibido);
     }
+    expect(leer("src/components/Pie.astro")).not.toMatch(/contable\.cloud/i);
   });
   it("cada zona de la portada tiene su escena, su banda y su sitio en el CSS", () => {
     const css = leer("src/components/portada/portada.css");
